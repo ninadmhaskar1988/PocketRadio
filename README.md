@@ -31,7 +31,7 @@
 
 Open directly in Chrome, Edge, Brave, or Safari on **Android** or **PC**:
 
-👉 **Live App:** **https://ninadmhaskar1988.github.io/PocketRadio-India/**
+👉 **Live App:** **[https://ninadmhaskar1988.github.io/PocketRadio-India/](https://ninadmhaskar1988.github.io/PocketRadio/)**
 
 - **Android App Experience:** Open the link in **Android Chrome** → tap **⋮ (Menu)** → **Add to Home screen** to launch it like a standalone radio app with lock-screen media controls (`Play / Pause / Next`).
 - **Auto-Skip Offline Streams:** Automatically skips dead streams and caches the Indian station catalog locally for 12 hours.
