@@ -4,13 +4,10 @@
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-blue?style=flat-square)
 [![GitHub Downloads](https://img.shields.io/github/downloads/ninadmhaskar1988/PocketRadio-India/total?style=flat-square&color=FFD447&label=EXE%20Downloads)](https://github.com/ninadmhaskar1988/PocketRadio-India/releases)
-[![Repo Stars](https://img.shields.io/github/stars/ninadmhaskar1988/PocketRadio-India?style=flat-square&color=FF9F1C)](https://github.com/ninadmhaskar1988/PocketRadio-India/stargazers)
 ![Stations](https://img.shields.io/badge/Indian%20Channels-500%2B%20Live-34E89E?style=flat-square)
 [![Website Visits](https://hits.sh/ninadmhaskar1988.github.io/PocketRadio-India.svg?style=flat-square&label=Website%20Visits&color=34E89E&labelColor=111318)](https://ninadmhaskar1988.github.io/PocketRadio-India/)
 [![Live Listeners](https://hits.sh/ninadmhaskar1988.github.io/PocketRadio-India.svg?style=flat-square&label=Listeners%20%2F%20Visits&color=34E89E&labelColor=111318)](https://ninadmhaskar1988.github.io/PocketRadio-India/)
-![Python](https://img.shields.io/badge/Python-3.10%2B-yellow?style=flat-square)
-![Architecture](https://img.shields.io/badge/Cost-Zero%20Server%20%2F%20No%20API%20Key-brightgreen?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)
+[![Release Downloads](https://img.shields.io/github/downloads/ninadmhaskar1988/PocketRadio-India/total?style=flat-square&color=FFD447&labelColor=111318&label=EXE%20Downloads&logo=windows&logoColor=FFD447)](https://github.com/ninadmhaskar1988/PocketRadio-India/releases)
 
 ---
 
