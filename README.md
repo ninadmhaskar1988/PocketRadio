@@ -66,5 +66,33 @@ pip install -r requirements.txt
 # 3. Launch the app
 python main.py
 
+____________________________________________________________________________________________________________________________
+
+### 🛠️ Languages & Tech Stack
+
+### Programming & Markup Languages
+- **Python 3.10+** — Desktop backend, multi-mirror API fetcher, live chunked MP3 stream recorder, async window worker, and Windows COM audio session monitor.
+- **HTML5** — Semantic structure for both the desktop WebView UI and responsive mobile/web interface, including `<audio>` and `<canvas>`.
+- **CSS3** — Custom Retro-Comic / Neo-Brutalist theme using CSS Grid, Flexbox, CSS variables, media queries, and hardware-friendly transitions.
+- **JavaScript (ES6+)** — Interactive analog FM frequency dial, real-time spectrum canvas visualizer, MediaSession lock-screen/keyboard controls, delegated list rendering, and `localStorage` persistence.
+
+### Libraries & Tools
+- **[pywebview](https://pywebview.flowrl.com/)** — Native lightweight Edge WebView2 desktop window & Python–JS bridge.
+- **[hls.js (v1.5.17)](https://github.com/video-dev/hls.js/)** — Bundled locally (`hls.min.js`) for `.m3u8` HLS streams (such as Akashvani / AIR) with no external CDN script execution.
+- **[pycaw](https://github.com/AndreMiras/pycaw) & comtypes** — Windows Core Audio API integration for automatic volume ducking when other apps play sound.
+- **[Requests](https://requests.readthedocs.io/)** — HTTP client with mirror fallback and streaming chunk downloads for live MP3 recording.
+- **[PyInstaller](https://pyinstaller.org/)** — Packages the Python application and local UI assets into a standalone portable Windows `.exe`.
+
+
+🙏 Credits & Acknowledgments
+
+    Created & Maintained by: Ninad Mhaskar (ninadmhaskar1988)
+
+    Radio Station Directory: Powered by the open-source community Radio-Browser API (radio-browser.info) providing public metadata and stream URLs for Indian radio stations.
+
+    Open-Source Libraries: Special thanks to the maintainers of pywebview, hls.js, pycaw, comtypes, requests, and PyInstaller.
+
+    Broadcasters: All radio stream trademarks, station names, and audio broadcasts belong to their respective owners (including Akashvani / All India Radio and private FM networks).
+
 
 
