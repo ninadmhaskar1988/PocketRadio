@@ -23,13 +23,9 @@
 
 ## 📸 Screenshots
 
-> *(Add your screenshots inside `assets/` and they will render here automatically)*
+<img width="953" height="538" alt="Screenshot 2026-12-14 193237" src="https://github.com/user-attachments/assets/070755e6-6bdb-481b-9608-42fa26a8f686" />
 
-| Full Tuner & All-India Browser | Floating Mini-Bar Mode |
-|---|---|
-| ![Full View](assets/preview-full.png) | ![Mini Bar](assets/preview-mini.png) |
-
----
+<img width="624" height="120" alt="image" src="https://github.com/user-attachments/assets/72615702-a250-476b-a90f-1f94d72989ac" />
 
 ## 🚀 Download Portable Windows App (`.exe`)
 
