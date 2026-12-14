@@ -56,19 +56,22 @@ No Python installation required:
 - Python 3.10 or higher
 
 ### Steps
+
 ```bash
 # 1. Clone the repository
 git clone [https://github.com/ninadmhaskar1988/PocketRadio-India.git](https://github.com/ninadmhaskar1988/PocketRadio-India.git)
 cd PocketRadio-India
+
 # 2. Install dependencies
 pip install -r requirements.txt
 
 # 3. Launch the app
 python main.py
+```
 
-____________________________________________________________________________________________________________________________
+---
 
-### 🛠️ Languages & Tech Stack
+## 🛠️ Languages & Tech Stack
 
 ### Programming & Markup Languages
 - **Python 3.10+** — Desktop backend, multi-mirror API fetcher, live chunked MP3 stream recorder, async window worker, and Windows COM audio session monitor.
@@ -83,16 +86,11 @@ ________________________________________________________________________________
 - **[Requests](https://requests.readthedocs.io/)** — HTTP client with mirror fallback and streaming chunk downloads for live MP3 recording.
 - **[PyInstaller](https://pyinstaller.org/)** — Packages the Python application and local UI assets into a standalone portable Windows `.exe`.
 
+---
 
-🙏 Credits & Acknowledgments
+## 🙏 Credits & Acknowledgments
 
-    Created & Maintained by: Ninad Mhaskar (ninadmhaskar1988)
-
-    Radio Station Directory: Powered by the open-source community Radio-Browser API (radio-browser.info) providing public metadata and stream URLs for Indian radio stations.
-
-    Open-Source Libraries: Special thanks to the maintainers of pywebview, hls.js, pycaw, comtypes, requests, and PyInstaller.
-
-    Broadcasters: All radio stream trademarks, station names, and audio broadcasts belong to their respective owners (including Akashvani / All India Radio and private FM networks).
-
-
-
+- **Created & Maintained by:** [Ninad Mhaskar (`ninadmhaskar1988`)](https://github.com/ninadmhaskar1988)
+- **Radio Station Directory:** Powered by the open-source community **[Radio-Browser API](https://www.radio-browser.info/)** (`radio-browser.info`) providing public metadata and stream URLs for Indian radio stations.
+- **Open-Source Libraries:** Special thanks to the maintainers of `pywebview`, `hls.js`, `pycaw`, `comtypes`, `requests`, and `PyInstaller`.
+- **Broadcasters:** All radio stream trademarks, station names, and and audio broadcasts belong to their respective owners (including Akashvani / All India Radio and private FM networks).
