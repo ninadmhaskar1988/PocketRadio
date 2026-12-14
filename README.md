@@ -41,7 +41,7 @@ Open directly in Chrome, Edge, Brave, or Safari on **Android** or **PC**:
 
 No Python installation required:
 
-1. Go to the [**Releases**](https://github.com/ninadmhaskar1988/PocketRadio-India/releases) page.
+1. Go to the [**Releases**](https://github.com/ninadmhaskar1988/PocketRadio/releases) page.
 2. Download **`PocketRadioIndia.exe`** from the latest release.
 3. Place it in any folder and double-click to run (creates a portable `data/` folder right beside the executable).
 
